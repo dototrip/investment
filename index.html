@@ -12,7 +12,11 @@ table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;ove
 td,th{padding:10px 12px;border-bottom:1px solid #eee;text-align:left;font-size:15px}
 .card{background:#fff;border-radius:12px;padding:16px;margin-bottom:12px}
 .card h2{font-size:18px;margin:0 0 6px}
-.price{font-size:22px;font-weight:700;margin:0 0 8px}
+.price{font-size:30px;font-weight:700;margin:0}
+.cols{display:flex;gap:16px}
+.left,.right{flex:1;min-width:0}
+.cap{color:#888;font-size:12px;margin:0 0 2px}
+td.rate{font-size:18px;font-weight:700}
 .badge{font-size:13px;padding:2px 10px;border-radius:99px;color:#fff;vertical-align:2px}
 .sell{color:#d32f2f}.buy{color:#2e7d32}.wait{color:#888}
 .badge.sell{background:#d32f2f;color:#fff}.badge.buy{background:#2e7d32;color:#fff}.badge.wait{background:#999;color:#fff}
@@ -21,31 +25,35 @@ td,th{padding:10px 12px;border-bottom:1px solid #eee;text-align:left;font-size:1
 footer{color:#888;font-size:12px;margin-top:20px}
 </style></head><body><main>
 <h1>投資結果</h1>
-<p class="meta">更新 2026-12-22 14:24 JST ／ Gemini API分析</p>
+<p class="meta">更新 12/22 14:24 JST ／ Gemini API分析</p>
 <table><tr><th>銘柄</th><th>結論</th><th>現在値</th><th>おすすめ</th></tr>
-<tr><td>GOLD_USD</td><td class="sell"><b>SELL</b></td><td>3,618.2</td><td>3,645.9</td></tr>
-<tr><td>AUDJPY</td><td class="wait"><b>見送り</b></td><td>104.7</td><td>-</td></tr>
-<tr><td>N225_JPY</td><td class="wait"><b>見送り</b></td><td>61,140.0</td><td>-</td></tr>
-<tr><td>NZDJPY</td><td class="wait"><b>見送り</b></td><td>86.631</td><td>-</td></tr>
+<tr><td>GOLD_USD</td><td class="sell"><b>SELL</b></td><td class="rate">3,618.2</td><td>3,645.9</td></tr>
+<tr><td>AUDJPY</td><td class="wait"><b>見送り</b></td><td class="rate">104.7</td><td>-</td></tr>
+<tr><td>N225_JPY</td><td class="wait"><b>見送り</b></td><td class="rate">61,140.0</td><td>-</td></tr>
+<tr><td>NZDJPY</td><td class="wait"><b>見送り</b></td><td class="rate">86.631</td><td>-</td></tr>
 </table>
 <section class="card">
-<h2>GOLD_USD <span class="badge sell">SELL</span></h2>
-<p class="price">3,618.2</p><p class="entry sell">おすすめ 3,645.9<span>（3640.9〜3646.4）</span></p><p>TP1 3,611.2　TP2 3,425.2　SL 3,677.5</p>
+<h2>GOLD_USD</h2>
+<div class="cols"><div class="left"><p class="cap">現在レート</p><p class="price">3,618.2</p></div>
+<div class="right"><p class="cap">エントリーポイント</p><p class="entry sell">3,645.9 SELL<span>（3640.9〜3646.4）</span></p><p>TP1 3,611.2　TP2 3,425.2　SL 3,677.5</p></div></div>
 <p class="trigger">1h SMA20(3,645.9)付近までの戻りで上値を抑えられ、15m足で反落を確認できたら売りで入る。</p>
 <p>全時間軸の下降トレンドに従い、短期の突っ込み売りを避けて3,645.9付近への戻り売りを狙う。</p></section>
 <section class="card">
-<h2>AUDJPY <span class="badge wait">見送り</span></h2>
-<p class="price">104.7</p>
+<h2>AUDJPY</h2>
+<div class="cols"><div class="left"><p class="cap">現在レート</p><p class="price">104.7</p></div>
+<div class="right"><p class="cap">エントリーポイント</p><p class="entry wait">見送り</p></div></div>
 <p class="trigger">4hレンジ上限(105.1)を上抜けて定着するか、1hレンジ下限(104.6)を明確に下抜けて日足・週足方向へ動き出したら検討する。</p>
 <p>上位足の下降トレンドと4hの上昇過熱が対立しているため、狭いレンジをブレイクするまで静観する。</p></section>
 <section class="card">
-<h2>N225_JPY <span class="badge wait">見送り</span></h2>
-<p class="price">61,140.0</p>
+<h2>N225_JPY</h2>
+<div class="cols"><div class="left"><p class="cap">現在レート</p><p class="price">61,140.0</p></div>
+<div class="right"><p class="cap">エントリーポイント</p><p class="entry wait">見送り</p></div></div>
 <p class="trigger">週足SMA50(61,730.2)や4hレンジ上限(61,653.9)を明確に上抜けるか、1hレンジ下限(60,276.6)付近まで十分に押して反発したら買いを検討する。</p>
 <p>急反発後の高値圏かつ上位足抵抗帯の直下に位置するため、高値掴みを避けて押し目か上抜けを待つ。</p></section>
 <section class="card">
-<h2>NZDJPY <span class="badge wait">見送り</span></h2>
-<p class="price">86.631</p>
+<h2>NZDJPY</h2>
+<div class="cols"><div class="left"><p class="cap">現在レート</p><p class="price">86.631</p></div>
+<div class="right"><p class="cap">エントリーポイント</p><p class="entry wait">見送り</p></div></div>
 <p class="trigger">4hレンジ上限(86.898)での反落を確認して売るか、1hレンジ下限(86.115)を明確に下抜けて週足方向へトレンドが出たら検討する。</p>
 <p>短期的な値動きが乏しくレンジ中央で方向感が定まらないため、節目の到達またはブレイクまで見送る。</p></section>
 
